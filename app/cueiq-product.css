@@ -54,3 +54,17 @@
 .cqEyeShots{margin-top:70px}
 .cqHowHead{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;margin-bottom:56px}.cqHowHead .cqHeading{margin-bottom:0}.cqHowHead .cqPhone{justify-self:center;width:min(100%,240px)}
 @media(max-width:900px){.cqHowHead{grid-template-columns:1fr;gap:34px}.cqEyeShots{margin-top:46px}.cqDuo .cqPhone{width:min(44%,240px)}.cqDuo .cqPhone:nth-child(2){margin-top:34px}}
+.cqSignupGrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.cqSignupGrid h1{font-size:clamp(36px,4.8vw,60px);line-height:1.05;margin:0 0 20px}
+.cqSignupGrid .cqHeroCopy>img{width:min(100%,300px);height:auto;margin:0 0 28px}
+.cqSignupPoints{display:grid;gap:12px;margin:26px 0;padding-left:20px;color:var(--cq-muted)}.cqSignupPoints strong{color:var(--cq-ink)}
+.cqSignupCard{display:grid;gap:16px;padding:28px;border-radius:22px;background:var(--cq-panel);border:1px solid var(--cq-line);color:var(--cq-muted);font-size:15px}.cqSignupCard strong{color:var(--cq-ink)}.cqSignupCard a{color:var(--cq-teal);text-decoration:underline}
+.cqSignupForm{min-height:150px;min-width:0}
+@media(max-width:860px){.cqSignupGrid{grid-template-columns:1fr;gap:36px}.cqSignupCard{padding:20px}}
+/* The page already shows the logo and description, so the embed's own copies are hidden. Its text is recoloured for the dark card. */
+.cq .cqSignupForm .above-image,.cq .cqSignupForm .text-block{display:none!important}
+.cq .cqSignupForm .inline-container,.cq .cqSignupForm .below-image,.cq .cqSignupForm .emailoctopus-form-wrapper{background:transparent!important;border:0!important;box-shadow:none!important;width:100%!important;max-width:none!important;padding:0!important;margin:0!important}
+.cq .cqSignupForm label,.cq .cqSignupForm .emailoctopus-success-message,.cq .cqSignupForm .mastfoot p,.cq .cqSignupForm .mastfoot a{color:var(--cq-ink)!important}
+.cq .cqSignupForm .emailoctopus-error-message{color:#ffb4a8!important}
+.cqSignupJump{display:none!important}
+@media(max-width:860px){.cqSignupJump{display:inline-flex!important;margin-top:24px}.cqSignupForm{min-height:190px}}
