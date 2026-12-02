@@ -4,12 +4,12 @@ import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
-  description: "How One Better Labs and the CueIQ app handle your information: no accounts, no tracking, and table photos that are never stored.",
+  description: "How One Better Labs, its website and the CueIQ app handle your information, including the CueIQ early sign-up list.",
 };
 
 export default function Page() {
   return (
-    <LegalPage title="Privacy policy" updated="24 November 2026">
+    <LegalPage title="Privacy policy" updated="30 November 2026">
       <p>
         This policy explains what information the CueIQ app and this website handle, what happens to it, and the
         choices you have. It is written to be read. If anything is unclear, email{" "}
@@ -125,8 +125,8 @@ export default function Page() {
 
       <h2 id="website">This website</h2>
       <p>
-        This website has no accounts, no analytics and no advertising or tracking cookies; see the{" "}
-        <a href="/cookies/">cookie policy</a>. Like any website, the servers that deliver its pages (GitHub Pages)
+        This website has no accounts, and we do not add analytics or advertising to it; see the{" "}
+        <a href="/cookies/">cookie policy</a>. The early sign-up page uses outside services, described below. Like any website, the servers that deliver its pages (GitHub Pages)
         record technical details such as IP address and the pages requested when a page is loaded. We do not use these
         to identify you.
       </p>
@@ -134,7 +134,41 @@ export default function Page() {
         If you email us, we use your email address and what you tell us only to reply and to keep a record of the
         conversation, and we do not share it. Ask us at any time and we will delete it.
       </p>
-      <p>We will update this page before the website starts collecting anything else, such as an early-access sign-up list.</p>
+      <h3 id="early-access">CueIQ early sign-up list</h3>
+      <p>
+        If you sign up on our <a href="/early-access/">early sign-up page</a>, we collect your email address, any other
+        details the form asks for (such as a first name), and a record of your sign-up and consent. We use them only to
+        confirm your address and to email you about CueIQ’s launch and your early sign-up reward. We rely on your
+        consent. We do not sell the list.
+      </p>
+      <ul>
+        <li>
+          The list is run for us by EmailOctopus (Three Hearts Digital Ltd, a company registered in England and
+          Wales). It says contact lists are stored in the European Economic Area, mainly Ireland. Some of the other
+          companies it uses, including Google and some email delivery and technical services, process information in
+          the United States. See its{" "}
+          <a href="https://emailoctopus.com/legal/privacy">privacy policy</a> and{" "}
+          <a href="https://emailoctopus.com/legal/subprocessors">list of providers</a>.
+        </li>
+        <li>
+          Opening the sign-up page loads the form from EmailOctopus, along with Google reCAPTCHA, which helps block
+          spam. This happens even if you do not sign up. Those companies receive technical details such as your IP
+          address and browser, and Google may use cookies or similar storage. Google’s{" "}
+          <a href="https://policies.google.com/privacy">privacy policy</a> applies to reCAPTCHA.
+        </li>
+        <li>Our emails may record whether they were delivered or opened, and whether links in them were clicked.</li>
+        <li>
+          We keep your details while we are sending CueIQ launch news and providing the early sign-up reward. You can
+          unsubscribe using the link in our emails. After you unsubscribe, a record of your address may be kept so you
+          are not emailed again. To have your details deleted, email{" "}
+          <a href={`mailto:${site.email}`}>{site.email}</a>.
+        </li>
+        <li>
+          You can withdraw your consent at any time, ask to see, correct or delete your details, and, if you are in
+          the UK, complain to the Information Commissioner’s Office (ico.org.uk).
+        </li>
+        <li>The list is not for children under 13.</li>
+      </ul>
 
       <h2>Changes to this policy</h2>
       <p>

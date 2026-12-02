@@ -91,7 +91,7 @@ export function CueIqProductPage() {
         <h1>Meet CueIQ<span>Your AI-powered pool coach</span></h1>
         <p className="cqSupport">See the table differently.</p>
         <p>Photograph a table and see the shot. Practise it with drills built on real physics. Try any shot yourself. Keep score when it counts.</p>
-        <div className="button-row"><Link className="button cqButton" href="/contact">Follow the journey <span>↗</span></Link><a className="button cqGhost" href="#inside">See what&apos;s inside <span>↓</span></a></div>
+        <div className="button-row"><Link className="button cqButton" href="/early-access">Get early access <span>↗</span></Link><a className="button cqGhost" href="#inside">See what&apos;s inside <span>↓</span></a></div>
       </div>
       <div className="cqHeroVisual"><Duo priority screens={[shot("home", "The CueIQ home screen: Analysis, Training, Shot Lab and Match Centre"), shot("route-players-view", "A planned route in the Analysis Centre, seen from the player's eye with the balls numbered in order")]} /></div>
     </div></section>
@@ -146,8 +146,8 @@ export function CueIqProductPage() {
     </div></section>
 
     <section className="cqCta"><div className="container"><Image src="/cueiq/logo.png" alt="CueIQ, AI powered pool coach" width={340} height={117} className="cqCtaLogo" />
-      <h2>See the table differently.</h2><p>CueIQ is coming to Android. Follow the journey, or get in touch to hear when it is ready.</p>
-      <div className="button-row"><Link className="button cqButton" href="/contact">Follow the journey <span>↗</span></Link><Link className="button cqGhost" href="/our-story">Meet One Better Labs <span>→</span></Link></div>
+      <h2>See the table differently.</h2><p>CueIQ is coming to Android. Sign up to hear about the launch and get an early sign-up reward.</p>
+      <div className="button-row"><Link className="button cqButton" href="/early-access">Get early access <span>↗</span></Link><Link className="button cqGhost" href="/our-story">Meet One Better Labs <span>→</span></Link></div>
     </div></section>
   </div>;
 }
