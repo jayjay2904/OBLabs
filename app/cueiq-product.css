@@ -68,3 +68,7 @@
 .cq .cqSignupForm .emailoctopus-error-message{color:#ffb4a8!important}
 .cqSignupJump{display:none!important}
 @media(max-width:860px){.cqSignupJump{display:inline-flex!important;margin-top:24px}.cqSignupForm{min-height:190px}}
+.cqPhoneScreen video{display:block;width:100%;height:100%;object-fit:cover}
+.cqClips{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}.cqClips figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.cqClips figcaption{max-width:280px}.cqClips strong{display:block;font-size:19px;margin-bottom:6px}.cqClips span{color:var(--cq-muted)}
+@media(max-width:900px){.cqClips{grid-template-columns:1fr;gap:48px}}
