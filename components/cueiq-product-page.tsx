@@ -46,6 +46,12 @@ const centres: Centre[] = [
   },
 ];
 
+const clips = [
+  ["drill-players-view", "Watch a drill from the table", "Switch from the view above to the player's eye and watch the shot played.", "A drill switching from the view from above to the player's eye view, then playing the shot"],
+  ["shotlab-draw-shot", "Try a shot your way", "Move the spin dot, check the preview, then shoot.", "The Shot Lab: the spin is changed, the preview updates and the shot is played"],
+  ["shotlab-aim-preview", "See where it will go", "Aim, change the spin or power, and the lines update as you go.", "The Shot Lab from above, with the predicted ball paths changing as the shot is adjusted"],
+] as const;
+
 const steps = [
   ["Photograph the table", "Stand high, keep all six pockets in shot, and take one clear photo."],
   ["Get the plan", "See the recommended shot, the reasoning behind it and the route around the table."],
@@ -103,6 +109,14 @@ export function CueIqProductPage() {
       <div className="cqBody"><p>Most tools focus on one shot at a time. Real improvement comes from the angles, the cue-ball control and the position that connect your shots.</p><p>CueIQ is built to show you why a shot works, not just whether it went in, and to turn every session into a chance to get a little better.</p></div>
     </div>
     <div className="container cqReasons">{reasons.map(([title, text]) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></section>
+
+    <section id="in-motion" className="cqSection"><div className="container">
+      <div className="cqHeading"><p className="cqLabel">See it in motion</p><h2>Watch it play.</h2></div>
+      <div className="cqClips">{clips.map(([name, title, text, description]) => <figure key={name}>
+        <div className="cqPhone"><div className="cqPhoneScreen"><video src={`/cueiq/video/${name}.mp4`} poster={`/cueiq/video/${name}.jpg`} width={540} height={1054} aria-label={description} autoPlay muted loop playsInline controls preload="metadata" /></div></div>
+        <figcaption><strong>{title}</strong><span>{text}</span></figcaption>
+      </figure>)}</div>
+    </div></section>
 
     <section id="inside" className="cqSection cqInside"><div className="container">
       <div className="cqHeading"><p className="cqLabel">Inside CueIQ</p><h2>Four ways to play smarter.</h2></div>
