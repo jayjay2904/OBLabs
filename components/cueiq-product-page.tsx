@@ -47,6 +47,7 @@ const centres: Centre[] = [
 ];
 
 const clips = [
+  ["analysis-clearance", "From photo to clearance", "Photograph your table and CueIQ rebuilds it, then shows a way to clear it.", "A photo of a pool table being read by CueIQ, rebuilt on screen, then the yellows and the black potted one by one"],
   ["drill-draw-back", "Watch a drill from the table", "Switch from the view above to the player's eye and watch the shot played.", "A drill switching from the view from above to the player's eye view, then playing the shot"],
   ["drill-speed", "Judge your pace", "Speed drills over two and three lengths of the table.", "A speed drill seen from behind the cue ball, rolled up and down the table"],
   ["drill-straightness", "Cue straight", "Send the white through a tight gap without touching either ball.", "The straightness drill seen from behind the cue ball, the white passing between two balls"],
