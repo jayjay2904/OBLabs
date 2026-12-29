@@ -48,7 +48,11 @@ const centres: Centre[] = [
 
 const clips = [
   ["drill-draw-back", "Watch a drill from the table", "Switch from the view above to the player's eye and watch the shot played.", "A drill switching from the view from above to the player's eye view, then playing the shot"],
+  ["drill-speed", "Judge your pace", "Speed drills over two and three lengths of the table.", "A speed drill seen from behind the cue ball, rolled up and down the table"],
+  ["drill-straightness", "Cue straight", "Send the white through a tight gap without touching either ball.", "The straightness drill seen from behind the cue ball, the white passing between two balls"],
+  ["drill-stop-the-white", "Stop the white", "Pot the ball and hold the white in the box, from further back each level.", "A potting drill switching to the player's eye view, then potting and stopping the white in the target box"],
   ["shotlab-aim-preview", "See where it will go", "Aim, change the spin or power, and the lines update as you go.", "The Shot Lab from above, with the predicted ball paths changing as the shot is adjusted"],
+  ["match-centre", "Keep score", "Toss for the break, count the frames and use the shot clock.", "Match Centre showing a coin toss, the frame score going up and the shot clock counting down"],
 ] as const;
 
 const steps = [
