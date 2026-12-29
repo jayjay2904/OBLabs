@@ -47,8 +47,7 @@ const centres: Centre[] = [
 ];
 
 const clips = [
-  ["drill-players-view", "Watch a drill from the table", "Switch from the view above to the player's eye and watch the shot played.", "A drill switching from the view from above to the player's eye view, then playing the shot"],
-  ["shotlab-draw-shot", "Try a shot your way", "Move the spin dot, check the preview, then shoot.", "The Shot Lab: the spin is changed, the preview updates and the shot is played"],
+  ["drill-draw-back", "Watch a drill from the table", "Switch from the view above to the player's eye and watch the shot played.", "A drill switching from the view from above to the player's eye view, then playing the shot"],
   ["shotlab-aim-preview", "See where it will go", "Aim, change the spin or power, and the lines update as you go.", "The Shot Lab from above, with the predicted ball paths changing as the shot is adjusted"],
 ] as const;
 
